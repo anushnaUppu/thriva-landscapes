@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Thriva Landscapes</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="images/logo.jpg" alt="Thriva Landscapes" height="82" style="border-radius: 50%;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="carbon.html">Carbon footprint</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-leaf" href="contact.html">Plan your garden</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="band "><div class="container"><div class="row g-5"><div class="col-lg-4"><small>Contact</small><h2>Tell us about your space.</h2><p>Whether it’s a family garden, a quiet terrace or the grounds of your business, share a few details and we’ll get back to you.</p><h3>Helpful to include</h3><ul><li>Where in Hyderabad your space is</li><li>Roughly how big it is and how it’s used</li><li>What you’d love it to feel like</li></ul></div><div class="col-lg-7 offset-lg-1"><form id="enquiry" class="row g-3 panel">
+          <h3 class="col-12">Send us an enquiry</h3>
+          <div class="col-12"><label class="form-label" for="name">Your name</label><input class="form-control" id="name" name="name" required></div>
+          <div class="col-12"><label class="form-label" for="email">Email</label><input type="email" class="form-control" id="email" name="email" required></div>
+          <div class="col-12"><label class="form-label" for="phone">Phone (optional)</label><input type="tel" class="form-control" id="phone" name="phone"></div>
+          <div class="col-12"><label class="form-label" for="who">I’m enquiring as</label><div><label class="pill"><input type="radio" name="who" id="who" value="Homeowner"> A homeowner</label> <label class="pill"><input type="radio" name="who" value="Business"> A business</label></div></div>
+          <div class="col-12"><label class="form-label" for="area">Where is the space?</label><input class="form-control" id="area" name="area" placeholder="Area or neighbourhood in Hyderabad"></div>
+          <div class="col-12"><label class="form-label" for="type">Type of space</label><select class="form-select" id="type" name="type"><option>Garden or lawn</option><option>Terrace or balcony</option><option>Courtyard</option><option>Business grounds</option></select></div>
+          <div class="col-12"><label class="form-label" for="msg">Tell us about your space</label><textarea class="form-control" id="msg" name="message" rows="4" placeholder="Size, light, what you’d like to change..."></textarea></div>
+          <div class="col-12"><button class="btn btn-leaf btn-lg" type="submit">Send enquiry</button></div>
+          <p id="status" class="col-12 mb-0" role="status"></p>
+        <small class="col-12">We’ll reply by email.</small></form></div></div></div></section>
+<section class="band tint text-center"><div class="container"><h2>Not sure where to start?</h2><p>Browse what we do for homes and businesses, then come back and tell us about your space.</p><a class="link me-3" href="services.html">See our services</a><a class="link" href="projects.html">View projects</a></div></section>
+<footer class="dark foot">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5"><h3>Thriva Landscapes</h3><p>Landscaping for homes and businesses in<br>Hyderabad</p></div>
+      <div class="col-md-4 d-flex flex-column gap-2"><a href="index.html">Home</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="carbon.html">Carbon footprint</a><a href="contact.html">Contact</a></div>
+      <div class="col-md-3">Hyderabad, India</div>
+    </div>
+    <hr><small>© 2026 Thriva Landscapes. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
