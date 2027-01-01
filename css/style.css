@@ -73,3 +73,35 @@ h2.how{padding-bottom:1.4rem;margin-bottom:0}
 .btn-cream{--bs-btn-bg:var(--cream);--bs-btn-color:var(--green);--bs-btn-hover-bg:#fff;--bs-btn-hover-color:var(--green)}
 .link.light{color:#fff}
 .dark .draw{margin:0 0 1rem}
+/* Home: the photo fills the first screen; the menu turns solid on scroll */
+.home .navbar{position:fixed;top:0;left:0;right:0;transition:background-color .3s,border-color .3s}
+.home .hero{min-height:100vh;min-height:100svh;background:linear-gradient(#0007,#0000 160px),linear-gradient(90deg,#000c,#0002 70%),url(../images/hero.jpg) center/cover}
+.home .navbar:not(.scrolled):not(:has(.navbar-collapse.show,.collapsing)){background:transparent;border-color:transparent}
+.home .navbar:not(.scrolled):not(:has(.navbar-collapse.show,.collapsing)) .nav-link{color:#fff}
+.home .navbar:not(.scrolled):not(:has(.navbar-collapse.show,.collapsing)) .navbar-toggler{background:#ffffffd9}
+.dark .link{color:#fff}
+
+/* Home page: content below the hero */
+.mint{background:var(--mint)}
+.lead-title{font-size:clamp(2.1rem,4vw,2.75rem);max-width:42rem}
+.lead-text{max-width:41rem}
+.space{height:100%;background:var(--card);border:1px solid #d5dfc8}
+.space img{width:100%;height:216px;object-fit:cover}
+.space-b{padding:1.6rem}
+.space h3{font-size:1.5rem;margin-bottom:.75rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin-bottom:1.25rem}
+.tags li{background:var(--mint);border-radius:50px;padding:.35rem .75rem;font-size:.8rem}
+.why-title{margin:3rem 0 1.25rem;font-size:2rem}
+.why>div>div{height:100%;border-top:2px solid var(--green);padding-top:.9rem}
+.why h3{font-size:1.15rem;margin-bottom:.35rem}
+.why p{font-size:.95rem;margin:0}
+.carbon{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;background:var(--green);color:#fff;padding:1.75rem;margin-top:2.5rem}
+.carbon h2{font-size:1.5rem;margin:0}
+.process h2{font-size:clamp(2rem,3.7vw,2.5rem)}
+.home .dark.process::after{display:none}
+.process li::before{content:"";display:block;border-top:1px solid #ffffff40;margin-bottom:1rem}
+.process li img{width:100%;border-radius:14px;margin-bottom:1rem}
+.step-n{display:block;font:600 1.75rem Fraunces,Georgia,serif}
+.closing .panel{border-radius:12px}
+/* Home: white menu once scrolled, and when the mobile menu is open */
+.home .navbar{background:#fff}

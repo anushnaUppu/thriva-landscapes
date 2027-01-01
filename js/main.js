@@ -21,3 +21,10 @@ form?.addEventListener("submit", async (e) => {
   }
 });
 
+// Home page: show the solid menu bar once scrolling starts.
+if (document.body.classList.contains("home")) {
+  const bar = document.querySelector(".navbar");
+  const update = () => bar.classList.toggle("scrolled", window.scrollY > 10);
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+}

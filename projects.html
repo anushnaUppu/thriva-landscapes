@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects | Thriva Landscapes</title>
+<title>Projects | THRIVA Landscapes</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg sticky-top">
+<nav class="navbar navbar-expand-xl sticky-top">
   <div class="container">
     <a class="navbar-brand" href="index.html"><img src="images/logo.jpg" alt="Thriva Landscapes" height="82" style="border-radius: 50%;"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
@@ -18,19 +18,69 @@
       <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-        <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="carbon.html">Carbon footprint</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-        <li class="nav-item"><a class="btn btn-leaf" href="contact.html">Plan your garden</a></li>
+        <li class="nav-item"><a class="btn btn-leaf" href="contact.html">Plan your space</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
-<section class="band "><div class="container"><small>Projects</small><h1>Garden ideas<br>to grow into.</h1><p class="lede">Browse the kinds of outdoor spaces we love to create for homes and businesses in Hyderabad. These pictures are illustrative inspiration, a place to start the conversation about your own garden.</p><span class="draw"></span></div></section>
-<section class="band tint"><div class="container"><div class="row g-3 cats d-none d-lg-flex"><p class="col-4">Gardens and lawns</p><p class="col-4">Courtyards and terraces</p><p class="col-4">Entrances and shared grounds</p></div><div class="row g-3"><div class="col-md-6 col-lg-4"><article class="proj"><img src="images/project1.jpg" alt="Garden retreats"><h3>Garden retreats</h3><p>Layered foliage and shaded paths that make a private corner feel calm.</p><small>Illustrative inspiration</small></article></div><div class="col-md-6 col-lg-4"><article class="proj"><img src="images/project2.jpg" alt="Lawns and borders"><h3>Lawns and borders</h3><p>Open green space edged with flowers for family afternoons.</p><small>Illustrative inspiration</small></article></div><div class="col-md-6 col-lg-4"><article class="proj"><img src="images/project3.jpg" alt="Courtyards"><h3>Courtyards</h3><p>Planters and greenery that soften a compact, paved space.</p><small>Illustrative inspiration</small></article></div><div class="col-md-6 col-lg-4"><article class="proj"><img src="images/project4.jpg" alt="Terraces"><h3>Terraces</h3><p>Container planting that brings greenery up to rooftop and balcony level.</p><small>Illustrative inspiration</small></article></div><div class="col-md-6 col-lg-4"><article class="proj"><img src="images/project5.jpg" alt="Welcoming entrances"><h3>Welcoming entrances</h3><p>Planting that gives a home or shop a warm first impression.</p><small>Illustrative inspiration</small></article></div><div class="col-md-6 col-lg-4"><article class="proj"><img src="images/project6.jpg" alt="Shared grounds"><h3>Shared grounds</h3><p>Green spaces for offices, shops and communal areas.</p><small>Illustrative inspiration</small></article></div></div></div></section>
-<section class="band dark"><div class="container"><span class="draw"></span><div class="row g-4 align-items-center"><div class="col-lg-7"><h2>Have a garden in mind?</h2><p class="mb-0">Tell us about your space in Hyderabad and we’ll help you shape it.</p></div><div class="col-lg-5 text-lg-end"><a class="btn btn-cream me-3" href="contact.html">Plan your garden</a><a class="link light" href="services.html">See our services</a></div></div></div></section>
+<section class="band text-center pb-3"><div class="container"><small>Projects</small><h1>Spaces we’ve brought to life.</h1><p>Indoor planting, balcony makeovers and green walls.</p><div class="pills mt-4"><a href="#indoor">Indoor plants</a><a href="#balcony">Balcony makeover</a><a href="#wall">Green wall</a></div></div></section>
+<style>
+.pills a{display:inline-block;margin:0 .5rem .5rem 0;padding:.45rem 1.1rem;border:1px solid var(--copper);border-radius:50px;color:var(--green);font-weight:700;text-decoration:none}
+.pills a:hover{background:var(--green);color:#fff}
+.show{padding:6rem 0}.show h2{font-size:clamp(2.4rem,4.5vw,3.8rem)}
+.show blockquote{font:italic 1.35rem Fraunces,Georgia,serif;border-left:3px solid var(--copper);padding-left:1rem;margin:1.5rem 0 2rem}
+.frame{position:relative;max-width:480px;margin:auto}
+.frame::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--copper);border-radius:999px 999px 14px 14px}
+.stage{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 14px 14px;box-shadow:0 30px 60px -25px #0d2a1899}
+.slide{position:absolute;inset:0;background:linear-gradient(160deg,#5c9a63,#14391f);opacity:0;transition:opacity 1.2s}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide.on img{animation:zoom 6s ease-out both}
+.bars{display:flex;gap:.5rem;margin-top:1.25rem;align-items:center}
+.bars .dot{flex:1;height:24px;border:0;padding:0;background:linear-gradient(#8886,#8886) center/100% 3px no-repeat}
+.bars .dot.on{background:linear-gradient(var(--copper),var(--copper)) left/0 3px no-repeat,linear-gradient(#8886,#8886) center/100% 3px no-repeat;background-position:left center,center;animation:fill 4.5s linear forwards}
+.paused .dot.on{animation:none;background-size:100% 3px}
+.pause{background:none;border:0;color:inherit;font-weight:700}
+@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+@keyframes fill{to{background-size:100% 3px,100% 3px}}
+@media (prefers-reduced-motion:reduce){.slide,.slide img,.dot{animation:none!important;transition:none}}
+/* Compact rectangular banners */
+.show{padding:1.25rem 0;scroll-margin-top:76px}
+.box{position:relative;max-width:900px;height:360px;margin:auto;overflow:hidden;border-radius:12px;color:#fff;box-shadow:0 18px 40px -22px #0d2a1899}
+.box .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000b,#0000 75%)}
+.box .copy{position:absolute;z-index:1;left:2rem;right:2rem;bottom:3.5rem;pointer-events:none}
+.box .copy a{pointer-events:auto}
+.box .copy>*{animation:up .8s both}.box .copy h2{font-size:2.2rem;animation-delay:.2s}.box .copy p{animation-delay:.4s}
+.box .bars{position:absolute;z-index:2;left:2rem;right:2rem;bottom:.75rem;margin:0}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.box .copy>*{animation:none}}
+</style>
+<section id="indoor" class="show ad"><div class="container"><div class="box"><div class="slide on"><img src="images/own/indoor-1.jpg" alt="Indoor plants project 1" onerror="this.remove()"></div><div class="slide"><img src="images/own/indoor-2.jpg" alt="Indoor plants project 2" onerror="this.remove()"></div><div class="slide"><img src="images/own/indoor-3.jpg" alt="Indoor plants project 3" onerror="this.remove()"></div><div class="slide"><img src="images/own/indoor-4.jpg" alt="Indoor plants project 4" onerror="this.remove()"></div><div class="copy"><div>Indoor plants</div><h2>Bring the outside in.</h2><p>“A little green changes how a room feels.”</p><a class="btn btn-sm btn-cream" href="contact.html">Plan your space</a></div><div class="bars"><button type="button" class="dot on" aria-label="Indoor plants photo 1"></button><button type="button" class="dot" aria-label="Indoor plants photo 2"></button><button type="button" class="dot" aria-label="Indoor plants photo 3"></button><button type="button" class="dot" aria-label="Indoor plants photo 4"></button><button type="button" class="pause">Pause</button></div></div></div></section>
+<section id="balcony" class="show ad"><div class="container"><div class="box"><div class="slide on"><img src="images/own/balcony-1.jpg" alt="Balcony makeover project 1" onerror="this.remove()"></div><div class="slide"><img src="images/own/balcony-2.jpg" alt="Balcony makeover project 2" onerror="this.remove()"></div><div class="slide"><img src="images/own/balcony-3.jpg" alt="Balcony makeover project 3" onerror="this.remove()"></div><div class="slide"><img src="images/own/balcony-4.jpg" alt="Balcony makeover project 4" onerror="this.remove()"></div><div class="copy"><div>Balcony makeover</div><h2>Small space, big change.</h2><p>“Even a small balcony can be a garden.”</p><a class="btn btn-sm btn-cream" href="contact.html">Plan your space</a></div><div class="bars"><button type="button" class="dot on" aria-label="Balcony makeover photo 1"></button><button type="button" class="dot" aria-label="Balcony makeover photo 2"></button><button type="button" class="dot" aria-label="Balcony makeover photo 3"></button><button type="button" class="dot" aria-label="Balcony makeover photo 4"></button><button type="button" class="pause">Pause</button></div></div></div></section>
+<section id="wall" class="show ad"><div class="container"><div class="box"><div class="slide on"><img src="images/own/wall-1.jpg" alt="Green wall project 1" onerror="this.remove()"></div><div class="slide"><img src="images/own/wall-2.jpg" alt="Green wall project 2" onerror="this.remove()"></div><div class="slide"><img src="images/own/wall-3.jpg" alt="Green wall project 3" onerror="this.remove()"></div><div class="slide"><img src="images/own/wall-4.jpg" alt="Green wall project 4" onerror="this.remove()"></div><div class="copy"><div>Green wall</div><h2>Grow upwards.</h2><p>“When the floor runs out, grow upwards.”</p><a class="btn btn-sm btn-cream" href="contact.html">Plan your space</a></div><div class="bars"><button type="button" class="dot on" aria-label="Green wall photo 1"></button><button type="button" class="dot" aria-label="Green wall photo 2"></button><button type="button" class="dot" aria-label="Green wall photo 3"></button><button type="button" class="dot" aria-label="Green wall photo 4"></button><button type="button" class="pause">Pause</button></div></div></div></section>
+<script>
+document.querySelectorAll(".ad").forEach((ad) => {
+  const slides = ad.querySelectorAll(".slide"), bars = ad.querySelectorAll(".dot"), pause = ad.querySelector(".pause");
+  let i = 0, timer;
+  const show = (k) => {
+    bars.forEach((b) => b.classList.remove("on")); void ad.offsetWidth;
+    i = k % slides.length;
+    slides.forEach((s, x) => s.classList.toggle("on", x === i));
+    bars.forEach((b, x) => b.classList.toggle("on", x === i));
+  };
+  const stop = () => { ad.classList.add("paused"); clearInterval(timer); timer = null; pause.textContent = "Play"; };
+  const play = () => { ad.classList.remove("paused"); clearInterval(timer); timer = setInterval(() => show(i + 1), 4500); pause.textContent = "Pause"; };
+  bars.forEach((b, x) => b.onclick = () => { show(x); if (timer) play(); });
+  pause.onclick = () => timer ? stop() : play();
+  matchMedia("(prefers-reduced-motion: reduce)").matches ? stop() : play();
+});
+</script>
+<section class="band dark"><div class="container"><h2>Like what you see?</h2><p>Tell us about your space and we’ll help you shape it.</p><a class="btn btn-cream" href="contact.html">Plan your space</a></div></section>
 <footer class="dark foot">
   <div class="container">
     <div class="row g-4">
